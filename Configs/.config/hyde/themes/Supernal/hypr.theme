@@ -1,0 +1,15 @@
+$HOME/.config/hypr/themes/theme.conf
+$GTK_THEME = Supernal
+$COLOR_SCHEME = prefer-dark
+
+general {
+    col.active_border = rgba(d84a3aff) rgba(c5a4c0ff) 45deg
+    col.inactive_border = rgba(354036ff)
+}
+
+group {
+    col.border_active = rgba(d84a3aff) rgba(c5a4c0ff) 45deg
+    col.border_inactive = rgba(354036ff)
+    col.border_locked_active = rgba(d84a3aff) rgba(c5a4c0ff) 45deg
+    col.border_locked_inactive = rgba(354036ff)
+}

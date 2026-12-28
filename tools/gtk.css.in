@@ -1,0 +1,78 @@
+
+/* Supernal — retain GTK's widget geometry and native assets. */
+@define-color theme_bg_color {background};
+@define-color theme_fg_color {foreground};
+@define-color theme_base_color {darker_background};
+@define-color theme_text_color {foreground};
+@define-color theme_selected_bg_color {selection};
+@define-color theme_selected_fg_color {bright_foreground};
+@define-color insensitive_fg_color {muted};
+@define-color borders {hyprland_inactive_border};
+@define-color accent_color {accent};
+@define-color accent_bg_color {accent};
+@define-color accent_fg_color {background};
+@define-color window_bg_color {background};
+@define-color window_fg_color {foreground};
+@define-color view_bg_color {darker_background};
+@define-color view_fg_color {foreground};
+@define-color headerbar_bg_color {dark_background};
+@define-color headerbar_fg_color {foreground};
+@define-color popover_bg_color {dark_background};
+@define-color popover_fg_color {foreground};
+@define-color card_bg_color {lighter_background};
+@define-color card_fg_color {foreground};
+@define-color success_color {bright_green};
+@define-color warning_color {yellow};
+@define-color error_color {bright_red};
+@define-color destructive_bg_color {red};
+@define-color destructive_fg_color {bright_foreground};
+
+window.background, .background > box > stack {
+    background-color: @window_bg_color;
+    color: @window_fg_color;
+}
+headerbar, menu, popover > contents, .sidebar {
+    background-image: none;
+    background-color: @headerbar_bg_color;
+    color: @headerbar_fg_color;
+    border-color: @borders;
+}
+.view, textview text, entry, list, treeview.view {
+    background-color: @view_bg_color;
+    color: @view_fg_color;
+}
+button:not(.flat):not(.suggested-action):not(.destructive-action) {
+    background-image: none;
+    background-color: {lighter_background};
+    border-color: @borders;
+    color: @theme_fg_color;
+    text-shadow: none;
+}
+button:disabled, label:disabled {
+    color: @insensitive_fg_color;
+}
+selection, textview text selection, entry selection, row:selected,
+.view:selected, menuitem:hover, button:not(.flat):hover {
+    background-color: @theme_selected_bg_color;
+    color: @theme_selected_fg_color;
+}
+entry:focus, button:focus {
+    border-color: @accent_color;
+    outline-color: @accent_color;
+}
+button.suggested-action, progressbar progress, scale highlight, switch:checked {
+    background-image: none;
+    background-color: @accent_bg_color;
+    color: @accent_fg_color;
+    border-color: @accent_bg_color;
+    text-shadow: none;
+}
+button.destructive-action {
+    background-image: none;
+    background-color: @destructive_bg_color;
+    color: @destructive_fg_color;
+    border-color: @destructive_bg_color;
+    text-shadow: none;
+}
+*:link { color: {bright_cyan}; }
+*:visited { color: {mauve}; }

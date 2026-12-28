@@ -1,0 +1,33 @@
+$HOME/.config/kitty/theme.conf
+foreground #fffdf4
+background #000000
+selection_foreground #fffef6
+selection_background #4a3339
+cursor #fffef6
+cursor_text_color #000000
+dynamic_background_opacity yes
+
+active_border_color #d84a3a
+inactive_border_color #354036
+active_tab_background #d84a3a
+active_tab_foreground #000000
+inactive_tab_background #0f150f
+inactive_tab_foreground #a3b1a3
+url_color #a5edff
+
+color0 #000000
+color1 #DC143C
+color2 #bcd58b
+color3 #f0cf8a
+color4 #98a8e8
+color5 #cba0e5
+color6 #b7dbda
+color7 #fffdf4
+color8 #829080
+color9 #ff8a76
+color10 #9df9ab
+color11 #ffe2a4
+color12 #b6c4f0
+color13 #e2c6ef
+color14 #a5edff
+color15 #fffef6

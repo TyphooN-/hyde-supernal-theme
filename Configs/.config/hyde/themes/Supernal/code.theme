@@ -1,0 +1,278 @@
+${cacheDir}/wallbash/code.json
+{
+  "colors": {
+    "terminal.ansiBlack": "#000000",
+    "terminal.ansiBrightBlack": "#829080",
+    "terminal.ansiRed": "#DC143C",
+    "terminal.ansiBrightRed": "#ff8a76",
+    "terminal.ansiGreen": "#bcd58b",
+    "terminal.ansiBrightGreen": "#9df9ab",
+    "terminal.ansiYellow": "#f0cf8a",
+    "terminal.ansiBrightYellow": "#ffe2a4",
+    "terminal.ansiBlue": "#98a8e8",
+    "terminal.ansiBrightBlue": "#b6c4f0",
+    "terminal.ansiMagenta": "#cba0e5",
+    "terminal.ansiBrightMagenta": "#e2c6ef",
+    "terminal.ansiCyan": "#b7dbda",
+    "terminal.ansiBrightCyan": "#a5edff",
+    "terminal.ansiWhite": "#fffdf4",
+    "terminal.ansiBrightWhite": "#fffef6",
+    "editor.background": "#000000",
+    "editor.foreground": "#fffdf4",
+    "terminal.background": "#000000",
+    "terminal.foreground": "#fffdf4",
+    "activityBar.background": "#000000",
+    "activityBar.foreground": "#fffdf4",
+    "sideBar.background": "#000000",
+    "sideBar.foreground": "#fffdf4",
+    "input.background": "#000000",
+    "input.foreground": "#fffdf4",
+    "dropdown.background": "#000000",
+    "dropdown.foreground": "#fffdf4",
+    "editorWidget.background": "#000000",
+    "editorWidget.foreground": "#fffdf4",
+    "editorSuggestWidget.background": "#000000",
+    "editorSuggestWidget.foreground": "#fffdf4",
+    "statusBar.background": "#000000",
+    "statusBar.foreground": "#fffdf4",
+    "notifications.background": "#000000",
+    "notifications.foreground": "#fffdf4",
+    "quickInput.background": "#000000",
+    "quickInput.foreground": "#fffdf4",
+    "menu.background": "#000000",
+    "menu.foreground": "#fffdf4",
+    "editorCursor.foreground": "#fffef6",
+    "editorCursor.background": "#000000",
+    "editor.selectionBackground": "#4a333960",
+    "editor.selectionForeground": "#fffef6",
+    "editor.inactiveSelectionBackground": "#4a333930",
+    "editor.findMatchBackground": "#f0cf8a40",
+    "editor.findMatchBorder": "#f0cf8a",
+    "terminalCursor.foreground": "#fffef6",
+    "terminalCursor.background": "#000000",
+    "terminal.selectionBackground": "#4a333960",
+    "terminal.selectionForeground": "#fffef6",
+    "terminal.inactiveSelectionBackground": "#4a333930",
+    "terminal.findMatchBackground": "#f0cf8a40",
+    "terminal.findMatchBorder": "#f0cf8a",
+    "button.foreground": "#000000",
+    "badge.foreground": "#000000",
+    "activityBarBadge.foreground": "#000000",
+    "tab.activeBackground": "#000000",
+    "tab.inactiveBackground": "#000000",
+    "panel.background": "#000000",
+    "editorGroupHeader.tabsBackground": "#000000",
+    "titleBar.activeBackground": "#000000",
+    "titleBar.inactiveBackground": "#000000",
+    "foreground": "#fffdf4",
+    "tab.activeForeground": "#fffdf4",
+    "titleBar.activeForeground": "#fffdf4",
+    "editorLineNumber.activeForeground": "#fffdf4",
+    "list.activeSelectionForeground": "#fffdf4",
+    "list.hoverForeground": "#fffdf4",
+    "editorSuggestWidget.selectedForeground": "#fffdf4",
+    "menu.selectionForeground": "#fffdf4",
+    "descriptionForeground": "#829080",
+    "tab.inactiveForeground": "#829080",
+    "titleBar.inactiveForeground": "#829080",
+    "activityBar.inactiveForeground": "#829080",
+    "editorLineNumber.foreground": "#829080",
+    "input.placeholderForeground": "#829080",
+    "input.border": "#829080",
+    "dropdown.border": "#829080",
+    "editorWidget.border": "#829080",
+    "menu.border": "#829080",
+    "gitDecoration.ignoredResourceForeground": "#829080",
+    "button.background": "#d84a3a",
+    "badge.background": "#d84a3a",
+    "progressBar.background": "#d84a3a",
+    "activityBarBadge.background": "#d84a3a",
+    "activityBar.activeBorder": "#d84a3a",
+    "tab.activeBorderTop": "#d84a3a",
+    "list.highlightForeground": "#d84a3a",
+    "terminal.tab.activeBorder": "#d84a3a",
+    "focusBorder": "#d84a3a80",
+    "scrollbarSlider.activeBackground": "#d84a3a80",
+    "list.activeSelectionBackground": "#d84a3a30",
+    "menu.selectionBackground": "#d84a3a30",
+    "editorSuggestWidget.selectedBackground": "#d84a3a30",
+    "list.focusBackground": "#d84a3a20",
+    "list.hoverBackground": "#d84a3a20",
+    "editor.selectionHighlightBackground": "#d84a3a20",
+    "panel.border": "#82908040",
+    "terminal.border": "#82908040",
+    "scrollbarSlider.background": "#82908040",
+    "list.inactiveSelectionBackground": "#82908040",
+    "selection.background": "#4a333980",
+    "textLink.foreground": "#98a8e8",
+    "editorInfo.foreground": "#98a8e8",
+    "button.hoverBackground": "#98a8e8",
+    "gitDecoration.addedResourceForeground": "#bcd58b",
+    "gitDecoration.untrackedResourceForeground": "#bcd58b",
+    "gitDecoration.modifiedResourceForeground": "#f2a878",
+    "editorWarning.foreground": "#f0cf8a",
+    "gitDecoration.conflictingResourceForeground": "#f0cf8a",
+    "errorForeground": "#DC143C",
+    "editorError.foreground": "#DC143C",
+    "gitDecoration.deletedResourceForeground": "#DC143C"
+  },
+  "semanticHighlighting": true,
+  "semanticTokenColors": {
+    "comment": {
+      "foreground": "#829080",
+      "fontStyle": "italic"
+    },
+    "comment.documentation": {
+      "foreground": "#829080",
+      "fontStyle": "italic"
+    },
+    "variable": "#fffdf4",
+    "variable.defaultLibrary": "#fffdf4",
+    "type.defaultLibrary": "#fffdf4",
+    "parameter": "#b7dbda",
+    "property": "#b7dbda",
+    "property.readonly": "#b7dbda",
+    "function.defaultLibrary": "#b7dbda",
+    "macro": "#b7dbda",
+    "variable.readonly": "#ffe2a4",
+    "enumMember": "#f2a878",
+    "number": "#f2a878",
+    "boolean": "#f2a878",
+    "function": "#98a8e8",
+    "method": "#98a8e8",
+    "namespace": "#98a8e8",
+    "decorator": "#98a8e8",
+    "class": "#f0cf8a",
+    "interface": "#f0cf8a",
+    "enum": "#f0cf8a",
+    "type": "#f0cf8a",
+    "typeParameter": "#f0cf8a",
+    "keyword": "#e2c6ef",
+    "operator": "#b6c4f0",
+    "string": "#bcd58b",
+    "regexp": "#a5edff"
+  },
+  "tokenColors": [
+    {
+      "scope": [
+        "comment"
+      ],
+      "settings": {
+        "foreground": "#829080",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "variable",
+        "support.type"
+      ],
+      "settings": {
+        "foreground": "#fffdf4"
+      }
+    },
+    {
+      "scope": [
+        "punctuation"
+      ],
+      "settings": {
+        "foreground": "#a3b1a3"
+      }
+    },
+    {
+      "scope": [
+        "variable.parameter",
+        "variable.other.property",
+        "support.function",
+        "entity.name.function.preprocessor"
+      ],
+      "settings": {
+        "foreground": "#b7dbda"
+      }
+    },
+    {
+      "scope": [
+        "variable.other.constant"
+      ],
+      "settings": {
+        "foreground": "#ffe2a4"
+      }
+    },
+    {
+      "scope": [
+        "constant.numeric",
+        "constant.language.boolean",
+        "variable.other.enummember"
+      ],
+      "settings": {
+        "foreground": "#f2a878"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function",
+        "entity.name.namespace",
+        "meta.function-call"
+      ],
+      "settings": {
+        "foreground": "#98a8e8"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type",
+        "entity.name.tag",
+        "storage.type"
+      ],
+      "settings": {
+        "foreground": "#f0cf8a"
+      }
+    },
+    {
+      "scope": [
+        "keyword",
+        "storage.modifier",
+        "constant.character.escape"
+      ],
+      "settings": {
+        "foreground": "#e2c6ef"
+      }
+    },
+    {
+      "scope": [
+        "keyword.operator"
+      ],
+      "settings": {
+        "foreground": "#b6c4f0"
+      }
+    },
+    {
+      "scope": [
+        "string",
+        "constant.character",
+        "markup.inserted"
+      ],
+      "settings": {
+        "foreground": "#bcd58b"
+      }
+    },
+    {
+      "scope": [
+        "string.regexp",
+        "markup.underline.link"
+      ],
+      "settings": {
+        "foreground": "#a5edff"
+      }
+    },
+    {
+      "scope": [
+        "invalid",
+        "markup.deleted"
+      ],
+      "settings": {
+        "foreground": "#DC143C"
+      }
+    }
+  ]
+}
